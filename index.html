@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Portfolio – Style Input avec Photo</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background-image: url(DRYW4309.WEBP);
+  
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+}
+
+h1 {
+  margin-bottom: 30px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* PHOTO */
+.avatar-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 12px;
+  border: 2px solid #334155;
+  object-fit: cover;
+}
+
+/* INPUT STYLE */
+.input-group {
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.input-style {
+  width: 100%;
+  padding: 14px;
+  margin-top: 6px;
+  background: transparent;
+  border: 1px solid #334155;
+  color: #e5e7eb;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.input-style:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 1px #38bdf8;
+}
+
+textarea.input-style {
+  resize: none;
+  height: 90px;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 14px;
+  background: #38bdf8;
+  border: none;
+  color: #020617;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+</style>
+</head>
+
+<body>
+  <div class="container">
+    <h1> Mon Portfolio</h1>
+
+    <!-- PHOTO -->
+    <div class="avatar-box">
+      <img src="hhhhh.jpg" alt="Photo de profil" class="avatar">
+    </div>
+
+    <div class="input-group">
+      <label>Nom</label>
+      <input class="input-style" value="RANDRIATIANA georges Mario" readonly>
+    </div>
+
+    <div class="input-group">
+      <label>Rôle</label>
+      <input class="input-style" value="développeur web " readonly>
+    </div>
+
+    <div class="input-group">
+      <label>Compétences</label>
+      <input class="input-style" value="bases de javaScript" readonly>
+    </div>
+
+    <div class="input-group">
+      <label>À propos</label>
+       <input class="input-style" value="étudiant passionné par le developpement web.">
+
+      
+    </div>
+
+    <button>Me contacter</button>
+  </div>
+</body>
+</html>
